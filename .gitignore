@@ -1,0 +1,16 @@
+# Local preferences, generated previews, and build outputs
+release/
+art-preview/
+__pycache__/
+*.pyc
+Smoke.exe
+Pippin-Windows.zip
+Tricks.gif
+designs.png
+reference.png
+sprites.png
+models/ref*.png
+*.user
+*.suo
+*.pdb
+.vs/
